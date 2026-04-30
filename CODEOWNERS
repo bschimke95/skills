@@ -8,3 +8,6 @@
 /skills/engineering/                    @canonical/platform-engineering
 /skills/documentation/                  @canonical/platform-engineering
 /skills/practices/                      @canonical/platform-engineering
+
+# Product skills — Canonical Kubernetes
+/skills/products/canonical-kubernetes/  @bschimke95
